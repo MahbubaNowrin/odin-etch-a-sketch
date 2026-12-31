@@ -4,7 +4,7 @@ A simple browser-based sketchpad built with HTML, CSS, and JavaScript as part of
 
 ## Live Preview
 
-[View Live Demo](ADD_YOUR_LIVE_PREVIEW_LINK_HERE)
+[View Live Demo](https://mahbubanowrin.github.io/odin-etch-a-sketch/)
 
 ## About
 
