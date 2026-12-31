@@ -1,0 +1,77 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: Arial;
+    background-color: #f4f1ea;
+    margin: 0;
+    padding: 25px;
+}
+
+h1 {
+    margin-bottom: 5px;
+}
+
+.subtitle{
+    margin-top: 0;
+    color: #666;
+    font-style: italic;
+}
+
+.instructions {
+    text-align: center;
+    margin: 15px 0;
+}
+
+.instructions p {
+    margin: 6px;
+}
+
+.buttons {
+    display: flex;
+    gap: 12px;
+    margin: 15px 0 20px;
+}
+
+button {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    background-color: #333;
+    color: white;
+}
+
+button:hover {
+    background-color: #555;
+}
+
+#container {
+    width: 600px;
+    height: 600px;
+    display: flex;
+    flex-wrap: wrap;
+    align-content: flex-start;
+    border: 2px solid #333;
+}
+
+#container div {
+    flex: 0 0 auto;
+    border: 1px solid black;
+}
+
+.ending-message {
+    margin-top: 18px;
+    color: #666;
+    font-style: italic
+}
+
+.steps {
+    text-align: left;
+    width: fit-content;
+    margin: auto;
+}
